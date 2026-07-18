@@ -46,4 +46,5 @@ npm start
 
 ## preview
 
-![alt text](image.png)
+<img width="1353" height="627" alt="image" src="https://github.com/user-attachments/assets/312ef136-e484-4257-a18c-6eb86b121788" />
+
